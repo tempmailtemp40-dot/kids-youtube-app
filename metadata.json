@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Kids & Parent",
+  "description": "Dual YouTube app clone experience for Parents and Kids with real-time keyword feed syncing and custom video approval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
